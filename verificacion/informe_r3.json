@@ -1,0 +1,65 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MAJOR",
+  "ubicacion": "§5.2",
+  "problema": "'Todas las políticas recogen más que el azar' contradicho por el IC de EPSS ≥ 0,01.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H2",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract, Resumen",
+  "problema": "IC y mejora no declarados como post hoc.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H3",
+  "severidad": "MINOR",
+  "ubicacion": "§8.3, §4",
+  "problema": "Mezcla instantánea con EPSS del día; frase de §4 sin fuente.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H4",
+  "severidad": "MINOR",
+  "ubicacion": "§5.3",
+  "problema": "Cita [5] no verificada para señales de explotación posteriores.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H5",
+  "severidad": "MINOR",
+  "ubicacion": "§6",
+  "problema": "'casi los mismos CVE' sin cuantificar.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H6",
+  "severidad": "MINOR",
+  "ubicacion": "trazabilidad",
+  "problema": "Cifras sin traza propia (14 de 177, 2021, coberturas, IC).",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H7",
+  "severidad": "MINOR",
+  "ubicacion": "maquetación",
+  "problema": "Hojas de contactos desactualizadas.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H8",
+  "severidad": "MINOR",
+  "ubicacion": "[7]",
+  "problema": "Sin título literal.",
+  "correccion": "ver informe de la ronda 3"
+ },
+ {
+  "id": "H9",
+  "severidad": "MINOR",
+  "ubicacion": "Figura 2b",
+  "problema": "Línea guía de p≥0,088 apunta al marcador equivocado.",
+  "correccion": "ver informe de la ronda 3"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "N1",
+  "severidad": "MINOR",
+  "ubicacion": "§3.3, §3.4",
+  "problema": "No mencionan la adenda 1c.",
+  "correccion": "ver informe de la ronda 6"
+ },
+ {
+  "id": "N2",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract, Resumen, §6",
+  "problema": "'salvo 0,01' sugiere que no supera al azar; es indistinguible.",
+  "correccion": "ver informe de la ronda 6"
+ },
+ {
+  "id": "N3",
+  "severidad": "MINOR",
+  "ubicacion": "descriptivo.py",
+  "problema": "Docstring desactualizado.",
+  "correccion": "ver informe de la ronda 6"
+ }
+]

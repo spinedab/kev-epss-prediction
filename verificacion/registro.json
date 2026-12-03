@@ -1,0 +1,746 @@
+{
+ "rondas": 14,
+ "hallazgos": [
+  {
+   "id": "R2-H1",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "Carga del percentil 0,90 doblemente redondeada: 33.105/343.221 = 9,645 % → 9,6 %, no 9,7 %.",
+   "ubicacion": "Abstract, Resumen, Tabla 1 (percentil 0,90), T8",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Cifras del Abstract en inglés y coberturas/cargas sin traza propia; '14 de las 177' sin traza.",
+   "ubicacion": "trazabilidad.yaml",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R2-H3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'aún no existían' / 'not yet been published' es hipótesis: solo se mide el año del identificador (130 de 131 con ID 2026).",
+   "ubicacion": "Abstract, Resumen, §5.1",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H4",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "La mediana del percentil actual se calcula sobre 175 entradas, no 177.",
+   "ubicacion": "§5.3",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H5",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Regla de frontera D0 no escrita; 1 CVE con dateAdded = D0.",
+   "ubicacion": "§3.2",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H6",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "p25 es el elemento n//4, no cuantil interpolado.",
+   "ubicacion": "§5.3",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H7",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "La rama KEV→'Remediar ya' contradice el texto (plazo según exposición e impacto); margen superior amplio.",
+   "ubicacion": "Figura 1",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H8",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Marcadores de tres políticas casi superpuestos.",
+   "ubicacion": "Figura 2b",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R2-H9",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'marcan casi los mismos CVE' no lo demuestra la tabla.",
+   "ubicacion": "§6",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R1-H1",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "'aún no existían/no publicados' no medido; 130/131 con ID 2026; 2 siguen sin puntuación.",
+   "ubicacion": "Abstract, Resumen, §5.1",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H2",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "0,088 calibrado con EPSS v3.0; cifras de [6] sobre 90 explotadas; falta muestra.",
+   "ubicacion": "§2, §3.3, §7",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H3",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "Comparación 85,6 % vs 30,4 % sin declarar diferencias de diseño y sesgos de [6].",
+   "ubicacion": "Abstract, §6",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H4",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "'far better than chance' sin IC; n=46; añadir Wilson y mejora sobre azar.",
+   "ubicacion": "Abstract, Resumen, §5.2",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H5",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "Confunde diseño (instantánea congelada) con capacidad de EPSS; 'se explota' vs 'entra en KEV'.",
+   "ubicacion": "Resumen, §6, §8.3",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R1-H6",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "Estabilidad del percentil entre versiones presentada como hecho sin fuente.",
+   "ubicacion": "§4, §6",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H7",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "Mediana de 3 días de [7] no verificada en texto completo; referencia sin título.",
+   "ubicacion": "§1, §6, [7]",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R1-H8",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Origen exacto de descarga EPSS.",
+   "ubicacion": "§3.1",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H9",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Alcance de la BOD 26-04 (FCEB, 180 días).",
+   "ubicacion": "Abstract, §1, Resumen",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H10",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Afirmación sobre recálculo diario de EPSS sin fuente.",
+   "ubicacion": "§5.3",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R1-H11",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Media de −7 días no implica 'a menudo'; autor y fecha de consulta.",
+   "ubicacion": "§1, [8]",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H12",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Base SSVC de la tabla debe citar [3].",
+   "ubicacion": "§2",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H13",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Anidamiento de conjuntos no se ve en la tabla.",
+   "ubicacion": "§6",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H14",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Método del cuartil y alcance de 'la mayoría'.",
+   "ubicacion": "§5.3",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H15",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Fechas de consulta, URL de [6], dividir [9].",
+   "ubicacion": "Referencias",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R1-H16",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Limitaciones: D0 16 días tras v5; percentil incluye KEV; sin IC.",
+   "ubicacion": "§7",
+   "confirmado_en": 3,
+   "nota": "corregido en el texto; confirmado por la ronda 3"
+  },
+  {
+   "id": "R3-H1",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "'Todas las políticas recogen más que el azar' contradicho por el IC de EPSS ≥ 0,01.",
+   "ubicacion": "§5.2",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "IC y mejora no declarados como post hoc.",
+   "ubicacion": "Abstract, Resumen",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Mezcla instantánea con EPSS del día; frase de §4 sin fuente.",
+   "ubicacion": "§8.3, §4",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H4",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Cita [5] no verificada para señales de explotación posteriores.",
+   "ubicacion": "§5.3",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H5",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'casi los mismos CVE' sin cuantificar.",
+   "ubicacion": "§6",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H6",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Cifras sin traza propia (14 de 177, 2021, coberturas, IC).",
+   "ubicacion": "trazabilidad",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R3-H7",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Hojas de contactos desactualizadas.",
+   "ubicacion": "maquetación",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R3-H8",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "Sin título literal.",
+   "ubicacion": "[7]",
+   "nota": "R3-H8: la página de [7] bloquea la lectura automática; redacción condicional y marca de título pendiente; lectura manual del autor antes de v1.0.0. R4-H4: es una instrucción de registro, ya ejecutada."
+  },
+  {
+   "id": "R3-H9",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Línea guía de p≥0,088 apunta al marcador equivocado.",
+   "ubicacion": "Figura 2b",
+   "confirmado_en": 4,
+   "nota": "confirmado por la ronda 4; R1-H7 corregido en lo sustantivo (redacción condicional), el título literal queda en R3-H8"
+  },
+  {
+   "id": "R4-H1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'Cada versión desplaza las puntuaciones' sin fuente.",
+   "ubicacion": "§2",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R4-H2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Generaliza a EPSS lo que vale para seis de siete umbrales.",
+   "ubicacion": "Abstract, Resumen, §6",
+   "confirmado_en": 5,
+   "nota": "confirmado por la ronda 5"
+  },
+  {
+   "id": "R4-H3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "No lista los recuentos de la adenda 1b.",
+   "ubicacion": "§3.3, §3.4, docstring",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R4-H4",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "Registrar la ronda 4.",
+   "ubicacion": "registro",
+   "nota": "R3-H8: la página de [7] bloquea la lectura automática; redacción condicional y marca de título pendiente; lectura manual del autor antes de v1.0.0. R4-H4: es una instrucción de registro, ya ejecutada."
+  },
+  {
+   "id": "R4-H5",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Cifras salen de dos scripts en todo el documento, no solo §5.",
+   "ubicacion": "Estado",
+   "confirmado_en": 5,
+   "nota": "confirmado por la ronda 5"
+  },
+  {
+   "id": "R5-H1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "T56/T78 doble redondeo en trazas.",
+   "ubicacion": "trazabilidad",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R5-H2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Faltan trazas literales en Abstract/Resumen y del 12.º.",
+   "ubicacion": "trazabilidad",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R5-H3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'cifras de §5' → todo el documento.",
+   "ubicacion": "Declaración IA",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R5-H4",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Interpretaciones sin marcador.",
+   "ubicacion": "§2, §3.3",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R5-H5",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Docstring desactualizado.",
+   "ubicacion": "descriptivo.py",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R5-H6",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'above 0.01' ambiguo.",
+   "ubicacion": "Abstract",
+   "confirmado_en": 6,
+   "nota": "confirmado por la ronda 6"
+  },
+  {
+   "id": "R5-H7",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "Lista partida y blancos tras figuras.",
+   "ubicacion": "PDF",
+   "nota": "Maquetación: el constructor mantiene figuras y tablas con su título y deja blanco al pie; no hay texto cortado ni solapado. Se revisará al pasar a v1.0.0."
+  },
+  {
+   "id": "R6-N1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "No mencionan la adenda 1c.",
+   "ubicacion": "§3.3, §3.4",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R6-N2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "'salvo 0,01' sugiere que no supera al azar; es indistinguible.",
+   "ubicacion": "Abstract, Resumen, §6",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R6-N3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Docstring desactualizado.",
+   "ubicacion": "descriptivo.py",
+   "confirmado_en": 7,
+   "nota": "confirmado por la ronda 7"
+  },
+  {
+   "id": "R8-H1",
+   "severidad": "MAJOR",
+   "estado": "cerrado",
+   "resumen": "96,9 % atribuido al marco completo; es del umbral EPSS solo.",
+   "ubicacion": "§2",
+   "confirmado_en": 9,
+   "nota": "confirmado por la ronda 9"
+  },
+  {
+   "id": "R8-H2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Frase de procedencia contradictoria.",
+   "ubicacion": "§2",
+   "confirmado_en": 10,
+   "nota": "confirmado por la ronda 10"
+  },
+  {
+   "id": "R8-H3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Vínculo de la mediana con KEV es contextual.",
+   "ubicacion": "§1, §6",
+   "confirmado_en": 9,
+   "nota": "confirmado por la ronda 9"
+  },
+  {
+   "id": "R8-H4",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Título pendiente.",
+   "ubicacion": "[7]",
+   "confirmado_en": 9,
+   "nota": "confirmado por la ronda 9"
+  },
+  {
+   "id": "R9-H1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "Nota de procedencia contradice §2.",
+   "ubicacion": "[6]",
+   "confirmado_en": 10,
+   "nota": "confirmado por la ronda 10"
+  },
+  {
+   "id": "R9-H2",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "F6/F7 desactualizados.",
+   "ubicacion": "FUENTES",
+   "nota": "Registro de fuentes (fuera del manuscrito) corregido tras la ronda 10: bloque antiguo marcado como sustituido; F6/F7 confirmados en la tabla."
+  },
+  {
+   "id": "R10-H1",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "Bloque antiguo sin marcar como sustituido.",
+   "ubicacion": "FUENTES",
+   "nota": "Registro de fuentes (fuera del manuscrito) corregido tras la ronda 10: bloque antiguo marcado como sustituido; F6/F7 confirmados en la tabla."
+  },
+  {
+   "id": "R11-V1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "`license: MIT` declara una sola licencia para la obra citada, cuyo título es «laboratorio y whitepaper» y cuyo `doi` es el del depósito del preprint. El LICENSE, el README y el front matter del manuscrito dicen texto y figuras CC BY 4.0 y código MIT; los datos de CISA y FIRST conservan sus condicion",
+   "ubicacion": "ciberseguridad/03-kev-epss/CITATION.cff (license)",
+   "confirmado_en": 12,
+   "nota": ""
+  },
+  {
+   "id": "R12-C1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "LICENSE declara «Code (lab/, scripts, KQL, Terraform): MIT License» sin excepción, de modo que lab/datos/ (catálogo KEV de CISA e instantáneas EPSS de FIRST, redistribuidos en el repositorio) queda nominalmente bajo MIT. README.md («Third-party data keeps its original terms») y la portada del PDF («",
+   "ubicacion": "ciberseguridad/03-kev-epss/LICENSE, línea 1",
+   "confirmado_en": 14,
+   "nota": ""
+  },
+  {
+   "id": "R13-L1",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "La excepción excluye de MIT todo el directorio lab/datos/, pero solo atribuye a terceros known_exploited_vulnerabilities*.json y epss_scores-*.csv.gz. lab/datos/SHA256SUMS es un fichero de huellas propio: queda excluido de MIT sin que se le asigne ninguna licencia. El efecto práctico es mínimo porqu",
+   "ubicacion": "03-kev-epss/LICENSE, línea 1 (y lab/datos/SHA256SUMS)",
+   "confirmado_en": 14,
+   "nota": ""
+  },
+  {
+   "id": "R13-L2",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "El proyecto no contiene ningún fichero KQL ni Terraform; la mención parece un resto de plantilla. Además, figuras/generar_figuras.py es código pero queda dentro de 'figuras/' bajo CC BY 4.0 según la línea de texto y figuras, lo que hace ambigua su licencia.",
+   "ubicacion": "03-kev-epss/LICENSE, línea 1: 'Code (lab/, scripts, KQL, Terraform)'",
+   "confirmado_en": 14,
+   "nota": ""
+  },
+  {
+   "id": "R13-L3",
+   "severidad": "MINOR",
+   "estado": "cerrado",
+   "resumen": "La fórmula literal de atribución \"EPSS scores provided by FIRST.org\" no aparece en FUENTES-VERIFICADAS.md (F5 solo respalda 'FIRST pide atribución') ni en el manuscrito. La FAQ de FIRST (consultada el 2026-12-03) dice que se pide atribución y remite a la página 'Get the Data' para la guía de atribuc",
+   "ubicacion": "03-kev-epss/README.md, línea 24",
+   "confirmado_en": 14,
+   "nota": ""
+  },
+  {
+   "id": "R13-L4",
+   "severidad": "BLOCKER",
+   "estado": "cerrado",
+   "resumen": "El control devuelve 'BLOQUEO 03-kev-epss: el manuscrito cambió después del sello de la ronda 10 (2026-11-30): volver a verificar', más 3 avisos: PDF reconstruido después del sello (revisar con hoja_contactos.py y volver a sellar), hallazgo R12-C1 abierto, ronda 13 sin informe registrado. Es un estad",
+   "ubicacion": "herramientas/control_whitepaper.py 03 (salida, EXIT=1)",
+   "confirmado_en": 14,
+   "nota": ""
+  },
+  {
+   "id": "R14-M1",
+   "severidad": "MINOR",
+   "estado": "aceptado",
+   "resumen": "La cabecera asigna MIT a figuras/generar_figuras.py y CC BY 4.0 a las 'figure images in figuras/', pero no dice nada de los ficheros de metadatos figuras/fig0N_*.json (hashes, texto alternativo), que no son ni código ni imagen. Es una ambigüedad residual del mismo tipo que R13-L2.",
+   "ubicacion": "03-kev-epss/LICENSE (cabecera); igual en 02-mcp-agentes/LICENSE y 04-pqc-criptoagilidad/LICENSE",
+   "nota": "Corregido tras la ronda 14 en los tres LICENSE: los .json de metadatos de figuras/ quedan nombrados bajo CC BY 4.0. Cambio de redacción en LICENSE, sin efecto en manuscrito, figuras ni PDF; se acepta sin nueva ronda."
+  }
+ ],
+ "historial": [
+  {
+   "ronda": 1,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "fuentes y método",
+   "manuscrito_revisado_sha256": "2678e36d1f618ce7e76dec31c48703d4a89b030173f03910e370cd96d60dd0d1",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "c653ce2b738f9fb91f2225eaff40ee47212dbe710fb5b59c353a19cb2caefd9b",
+    "fig02_cobertura_carga.png": "7592df8b5227971e09addb6725c91c56e24d2e3c82032f7095f051c14d170a2f"
+   },
+   "hallazgos": 16
+  },
+  {
+   "ronda": 2,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "reproducción y cifras",
+   "manuscrito_revisado_sha256": "2678e36d1f618ce7e76dec31c48703d4a89b030173f03910e370cd96d60dd0d1",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "c653ce2b738f9fb91f2225eaff40ee47212dbe710fb5b59c353a19cb2caefd9b",
+    "fig02_cobertura_carga.png": "7592df8b5227971e09addb6725c91c56e24d2e3c82032f7095f051c14d170a2f"
+   },
+   "hallazgos": 9
+  },
+  {
+   "ronda": 3,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "confirmación de correcciones R1 y R2",
+   "manuscrito_revisado_sha256": "483afcfa5da0fef1e5a5e34d9185a6b9aefd3f8f0ca03357666eea41d1ab2590",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "083993e70331727df084d24a668f6964b80887465bc5bbc37391c4b6d558b2d6"
+   },
+   "hallazgos": 9
+  },
+  {
+   "ronda": 4,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "confirmación de correcciones R3",
+   "manuscrito_revisado_sha256": "9c80da8e0b55dbadc8203c4c40a1d1ddc387dc6cd1e369ca0e61e6ffc04bcb00",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 5
+  },
+  {
+   "ronda": 5,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "confirmación de correcciones R4 y trazas",
+   "manuscrito_revisado_sha256": "e505d2e5da58cce324926800f80204bcec298aa43fba360b39dea10e00e2af28",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 7
+  },
+  {
+   "ronda": 6,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "confirmación R5",
+   "manuscrito_revisado_sha256": "04c3c0422f36afe8aee96e5bfe7f7331fd9f7ea76278225bdcc66ba33e2ec6ea",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 3
+  },
+  {
+   "ronda": 7,
+   "fecha": "2026-11-29",
+   "fecha_registro": "2026-11-29",
+   "tipo": "confirmación final R6",
+   "manuscrito_revisado_sha256": "2e7a354ccf8ee1967ff72dcd87b909e27b8edaf283f19e7a7c661f20e287003a",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 0
+  },
+  {
+   "ronda": 8,
+   "fecha": "2026-11-30",
+   "fecha_registro": "2026-11-30",
+   "tipo": "v0.1.1: auditorías externas",
+   "manuscrito_revisado_sha256": "bcdf486d5a07fc4378bcd82397b04b8773d1e3bac1b881ce094a42347efbe11f",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 4
+  },
+  {
+   "ronda": 9,
+   "fecha": "2026-11-30",
+   "fecha_registro": "2026-11-30",
+   "tipo": "confirmación R8",
+   "manuscrito_revisado_sha256": "478f23a93651662d665a264e48181ad47663dc9a5fb343cbf9bb10b42e629025",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 2
+  },
+  {
+   "ronda": 10,
+   "fecha": "2026-11-30",
+   "fecha_registro": "2026-11-30",
+   "tipo": "confirmación R9",
+   "manuscrito_revisado_sha256": "5ddc856b52b9fc289e47f6dfa6f69e8d518d4872cb7f8bd7d6c8e0ad753574dc",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 1
+  },
+  {
+   "ronda": 11,
+   "fecha": "2026-12-03",
+   "fecha_registro": "2026-12-03",
+   "tipo": "confirmación v1.0.0 (preprint)",
+   "manuscrito_revisado_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 1
+  },
+  {
+   "ronda": 12,
+   "fecha": "2026-12-03",
+   "fecha_registro": "2026-12-03",
+   "tipo": "confirmación de V1 (CITATION.cff)",
+   "manuscrito_revisado_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 1
+  },
+  {
+   "ronda": 13,
+   "fecha": "2026-12-03",
+   "fecha_registro": "2026-12-03",
+   "tipo": "confirmación de C1 (LICENSE)",
+   "manuscrito_revisado_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 4
+  },
+  {
+   "ronda": 14,
+   "fecha": "2026-12-03",
+   "fecha_registro": "2026-12-03",
+   "tipo": "confirmación de L1-L4 y C1 (LICENSE/README) y resellado",
+   "manuscrito_revisado_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+   "figuras_revisadas_sha256": {
+    "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+    "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+   },
+   "hallazgos": 1
+  }
+ ],
+ "sello": {
+  "fecha": "2026-12-03",
+  "ronda": 14,
+  "manuscrito_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+  "figuras_sha256": {
+   "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+   "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+  },
+  "pdf_sha256": "86452e0e2c3682f9089cf2200a1c427bc8452dcbd6858fff301ae94aaabcc7d9"
+ }
+}

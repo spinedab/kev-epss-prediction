@@ -1,0 +1,65 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MAJOR",
+  "ubicacion": "Abstract, Resumen, Tabla 1 (percentil 0,90), T8",
+  "problema": "Carga del percentil 0,90 doblemente redondeada: 33.105/343.221 = 9,645 % → 9,6 %, no 9,7 %.",
+  "correccion": "9,6 % / 9.6 %; calcular porcentajes desde recuentos."
+ },
+ {
+  "id": "H2",
+  "severidad": "MINOR",
+  "ubicacion": "trazabilidad.yaml",
+  "problema": "Cifras del Abstract en inglés y coberturas/cargas sin traza propia; '14 de las 177' sin traza.",
+  "correccion": "Añadir entradas para porcentajes redondeados y Abstract."
+ },
+ {
+  "id": "H3",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract, Resumen, §5.1",
+  "problema": "'aún no existían' / 'not yet been published' es hipótesis: solo se mide el año del identificador (130 de 131 con ID 2026).",
+  "correccion": "'probablemente porque aún no se habían publicado (130 de las 131 llevan identificador de 2026)'."
+ },
+ {
+  "id": "H4",
+  "severidad": "MINOR",
+  "ubicacion": "§5.3",
+  "problema": "La mediana del percentil actual se calcula sobre 175 entradas, no 177.",
+  "correccion": "Decir 175 entradas con puntuación el 29-nov."
+ },
+ {
+  "id": "H5",
+  "severidad": "MINOR",
+  "ubicacion": "§3.2",
+  "problema": "Regla de frontera D0 no escrita; 1 CVE con dateAdded = D0.",
+  "correccion": "Indicar que dateAdded = D0 cuenta como ya en KEV (1 caso)."
+ },
+ {
+  "id": "H6",
+  "severidad": "MINOR",
+  "ubicacion": "§5.3",
+  "problema": "p25 es el elemento n//4, no cuantil interpolado.",
+  "correccion": "Explicar el método."
+ },
+ {
+  "id": "H7",
+  "severidad": "MINOR",
+  "ubicacion": "Figura 1",
+  "problema": "La rama KEV→'Remediar ya' contradice el texto (plazo según exposición e impacto); margen superior amplio.",
+  "correccion": "Caja 'Remediar con plazo BOD 26-04 según exposición e impacto'."
+ },
+ {
+  "id": "H8",
+  "severidad": "MINOR",
+  "ubicacion": "Figura 2b",
+  "problema": "Marcadores de tres políticas casi superpuestos.",
+  "correccion": "Transparencia/borde o mencionarlo en el pie."
+ },
+ {
+  "id": "H9",
+  "severidad": "MINOR",
+  "ubicacion": "§6",
+  "problema": "'marcan casi los mismos CVE' no lo demuestra la tabla.",
+  "correccion": "Dar el solapamiento como comprobación posterior declarada."
+ }
+]

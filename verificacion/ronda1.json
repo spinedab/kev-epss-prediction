@@ -1,0 +1,114 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MAJOR",
+  "ubicacion": "Abstract, Resumen, §5.1",
+  "problema": "'aún no existían/no publicados' no medido; 130/131 con ID 2026; 2 siguen sin puntuación.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H2",
+  "severidad": "MAJOR",
+  "ubicacion": "§2, §3.3, §7",
+  "problema": "0,088 calibrado con EPSS v3.0; cifras de [6] sobre 90 explotadas; falta muestra.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H3",
+  "severidad": "MAJOR",
+  "ubicacion": "Abstract, §6",
+  "problema": "Comparación 85,6 % vs 30,4 % sin declarar diferencias de diseño y sesgos de [6].",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H4",
+  "severidad": "MAJOR",
+  "ubicacion": "Abstract, Resumen, §5.2",
+  "problema": "'far better than chance' sin IC; n=46; añadir Wilson y mejora sobre azar.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H5",
+  "severidad": "MAJOR",
+  "ubicacion": "Resumen, §6, §8.3",
+  "problema": "Confunde diseño (instantánea congelada) con capacidad de EPSS; 'se explota' vs 'entra en KEV'.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H6",
+  "severidad": "MAJOR",
+  "ubicacion": "§4, §6",
+  "problema": "Estabilidad del percentil entre versiones presentada como hecho sin fuente.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H7",
+  "severidad": "MAJOR",
+  "ubicacion": "§1, §6, [7]",
+  "problema": "Mediana de 3 días de [7] no verificada en texto completo; referencia sin título.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H8",
+  "severidad": "MINOR",
+  "ubicacion": "§3.1",
+  "problema": "Origen exacto de descarga EPSS.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H9",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract, §1, Resumen",
+  "problema": "Alcance de la BOD 26-04 (FCEB, 180 días).",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H10",
+  "severidad": "MINOR",
+  "ubicacion": "§5.3",
+  "problema": "Afirmación sobre recálculo diario de EPSS sin fuente.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H11",
+  "severidad": "MINOR",
+  "ubicacion": "§1, [8]",
+  "problema": "Media de −7 días no implica 'a menudo'; autor y fecha de consulta.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H12",
+  "severidad": "MINOR",
+  "ubicacion": "§2",
+  "problema": "Base SSVC de la tabla debe citar [3].",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H13",
+  "severidad": "MINOR",
+  "ubicacion": "§6",
+  "problema": "Anidamiento de conjuntos no se ve en la tabla.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H14",
+  "severidad": "MINOR",
+  "ubicacion": "§5.3",
+  "problema": "Método del cuartil y alcance de 'la mayoría'.",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H15",
+  "severidad": "MINOR",
+  "ubicacion": "Referencias",
+  "problema": "Fechas de consulta, URL de [6], dividir [9].",
+  "correccion": "ver informe completo de la ronda 1"
+ },
+ {
+  "id": "H16",
+  "severidad": "MINOR",
+  "ubicacion": "§7",
+  "problema": "Limitaciones: D0 16 días tras v5; percentil incluye KEV; sin IC.",
+  "correccion": "ver informe completo de la ronda 1"
+ }
+]

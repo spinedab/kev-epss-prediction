@@ -1,0 +1,92 @@
+{
+ "d0": "2026-07-01",
+ "fecha_catalogo_kev": "2026-11-27",
+ "kev_catalog_version": "2026.11.27",
+ "epss_modelo": "v2026.06.15",
+ "epss_fecha_d0": "2026-07-01T12:04:57Z",
+ "epss_fecha_actual": "2026-11-29T12:00:22Z",
+ "kev_total": 1808,
+ "kev_en_d0": 1631,
+ "kev_ventana": 177,
+ "poblacion_puntuada_no_kev": 343221,
+ "positivos_puntuados_en_d0": 46,
+ "ventana_sin_puntuacion_d0": 131,
+ "tasa_base": 0.000134,
+ "politicas": {
+  "epss>=0.01": {
+   "marcadas": 141559,
+   "verdaderos_positivos": 25,
+   "cobertura": 0.5435,
+   "eficiencia": 0.0002,
+   "carga": 0.4124
+  },
+  "epss>=0.088": {
+   "marcadas": 17584,
+   "verdaderos_positivos": 14,
+   "cobertura": 0.3043,
+   "eficiencia": 0.0008,
+   "carga": 0.0512
+  },
+  "epss>=0.1": {
+   "marcadas": 15902,
+   "verdaderos_positivos": 14,
+   "cobertura": 0.3043,
+   "eficiencia": 0.0009,
+   "carga": 0.0463
+  },
+  "epss>=0.5": {
+   "marcadas": 3429,
+   "verdaderos_positivos": 5,
+   "cobertura": 0.1087,
+   "eficiencia": 0.0015,
+   "carga": 0.01
+  },
+  "percentil>=0.9": {
+   "marcadas": 33105,
+   "verdaderos_positivos": 19,
+   "cobertura": 0.413,
+   "eficiencia": 0.0006,
+   "carga": 0.0965
+  },
+  "percentil>=0.95": {
+   "marcadas": 16013,
+   "verdaderos_positivos": 14,
+   "cobertura": 0.3043,
+   "eficiencia": 0.0009,
+   "carga": 0.0467
+  },
+  "percentil>=0.99": {
+   "marcadas": 2668,
+   "verdaderos_positivos": 4,
+   "cobertura": 0.087,
+   "eficiencia": 0.0015,
+   "carga": 0.0078
+  }
+ },
+ "positivos_percentil_d0": {
+  "mediana": 0.6636,
+  "p25": 0.3811,
+  "min": 0.0294
+ },
+ "positivos_epss_d0_mediana": 0.01292,
+ "ventana_por_anio_id_cve": {
+  "2008": 1,
+  "2015": 4,
+  "2016": 1,
+  "2019": 1,
+  "2021": 3,
+  "2022": 1,
+  "2023": 5,
+  "2024": 2,
+  "2025": 8,
+  "2026": 151
+ },
+ "ventana_percentil_actual_mediana_descriptivo": 0.9339,
+ "huellas": {
+  "evaluar.py": "c1fd18946c571cf5dc9b1d05da91dc857d273fb9655ea86f3c1f7c97d7b65be5",
+  "epss_scores-2026-07-01.csv.gz": "3aee5c0acb2c456a14b45618d239c69d644afc73c08f61e9e8de5641153d5b36",
+  "epss_scores-current.csv.gz": "5fe3e06284de180ed41874847a8fc7410f101606f3e61415e3d33b5db3507b20",
+  "known_exploited_vulnerabilities.json": "05be4bfcfd70004c57756f02231e308e4273cd0c0ae513695c91bf45de483b3d",
+  "known_exploited_vulnerabilities_schema.json": "0d5865c98694c5bfba2c78a26caf814f406b3fce8bfb81bef79e99c7f288b0e7"
+ }
+}

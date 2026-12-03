@@ -1,0 +1,9 @@
+[
+ {
+  "id": "V1",
+  "severidad": "MINOR",
+  "ubicacion": "ciberseguridad/03-kev-epss/CITATION.cff (license)",
+  "problema": "`license: MIT` declara una sola licencia para la obra citada, cuyo título es «laboratorio y whitepaper» y cuyo `doi` es el del depósito del preprint. El LICENSE, el README y el front matter del manuscrito dicen texto y figuras CC BY 4.0 y código MIT; los datos de CISA y FIRST conservan sus condiciones. El campo no es falso para el código, pero tal como está GitHub y Zenodo atribuirán MIT también al texto del whitepaper.",
+  "correccion": "Usar la lista SPDX que admite CFF 1.2.0: `license: [MIT, CC-BY-4.0]` (o citar el preprint aparte en preferred-citation con CC-BY-4.0). Requiere decisión expresa del autor; no cambia ninguna licencia, solo cómo se declara."
+ }
+]

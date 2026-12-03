@@ -1,0 +1,8 @@
+{
+ "manuscrito_sha256": "7623d8c76935a6bb204dcb2401fa95121e1afcb292a5446206016bed1b77a607",
+ "figuras_sha256": {
+  "fig01_modelo_capas.png": "7651c64e81e914a745df860fa8536c3329b16878300157335b4b5742f3148dd8",
+  "fig02_cobertura_carga.png": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7"
+ },
+ "pdf_sha256": "86452e0e2c3682f9089cf2200a1c427bc8452dcbd6858fff301ae94aaabcc7d9"
+}

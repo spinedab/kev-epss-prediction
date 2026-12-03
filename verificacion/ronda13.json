@@ -1,0 +1,30 @@
+[
+ {
+  "id": "L1",
+  "severidad": "MINOR",
+  "ubicacion": "03-kev-epss/LICENSE, línea 1 (y lab/datos/SHA256SUMS)",
+  "problema": "La excepción excluye de MIT todo el directorio lab/datos/, pero solo atribuye a terceros known_exploited_vulnerabilities*.json y epss_scores-*.csv.gz. lab/datos/SHA256SUMS es un fichero de huellas propio: queda excluido de MIT sin que se le asigne ninguna licencia. El efecto práctico es mínimo porque son huellas SHA-256, pero la redacción no es exacta.",
+  "correccion": "Acotar la excepción a los ficheros de terceros (p. ej. 'EXCEPT the third-party data files in lab/datos/: ...') o añadir 'lab/datos/SHA256SUMS is the author's own file and is MIT'."
+ },
+ {
+  "id": "L2",
+  "severidad": "MINOR",
+  "ubicacion": "03-kev-epss/LICENSE, línea 1: 'Code (lab/, scripts, KQL, Terraform)'",
+  "problema": "El proyecto no contiene ningún fichero KQL ni Terraform; la mención parece un resto de plantilla. Además, figuras/generar_figuras.py es código pero queda dentro de 'figuras/' bajo CC BY 4.0 según la línea de texto y figuras, lo que hace ambigua su licencia.",
+  "correccion": "Enumerar solo lo que existe (lab/*.py, figuras/generar_figuras.py) y precisar que el código de figuras/ es MIT y las figuras (SVG/JSON) CC BY 4.0."
+ },
+ {
+  "id": "L3",
+  "severidad": "MINOR",
+  "ubicacion": "03-kev-epss/README.md, línea 24",
+  "problema": "La fórmula literal de atribución \"EPSS scores provided by FIRST.org\" no aparece en FUENTES-VERIFICADAS.md (F5 solo respalda 'FIRST pide atribución') ni en el manuscrito. La FAQ de FIRST (consultada el 2026-12-03) dice que se pide atribución y remite a la página 'Get the Data' para la guía de atribución; esa redacción concreta no se ha comprobado aquí.",
+  "correccion": "Comprobar la fórmula en https://www.first.org/epss/data y añadirla a F5, o quitar las comillas y dejar 'Attribution requested (see first.org/epss/data)'."
+ },
+ {
+  "id": "L4",
+  "severidad": "BLOCKER",
+  "ubicacion": "herramientas/control_whitepaper.py 03 (salida, EXIT=1)",
+  "problema": "El control devuelve 'BLOQUEO 03-kev-epss: el manuscrito cambió después del sello de la ronda 10 (2026-11-30): volver a verificar', más 3 avisos: PDF reconstruido después del sello (revisar con hoja_contactos.py y volver a sellar), hallazgo R12-C1 abierto, ronda 13 sin informe registrado. Es un estado de proceso, no un defecto de LICENSE, pero impide publicar.",
+  "correccion": "Registrar esta ronda con registrar_ronda.py, cerrar R12-C1, revisar la maquetación con hoja_contactos.py, volver a verificar el manuscrito y sellar hasta que control_whitepaper.py 03 --publicar salga con 0."
+ }
+]

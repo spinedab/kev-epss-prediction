@@ -1,0 +1,51 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MINOR",
+  "ubicacion": "trazabilidad",
+  "problema": "T56/T78 doble redondeo en trazas.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H2",
+  "severidad": "MINOR",
+  "ubicacion": "trazabilidad",
+  "problema": "Faltan trazas literales en Abstract/Resumen y del 12.º.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H3",
+  "severidad": "MINOR",
+  "ubicacion": "Declaración IA",
+  "problema": "'cifras de §5' → todo el documento.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H4",
+  "severidad": "MINOR",
+  "ubicacion": "§2, §3.3",
+  "problema": "Interpretaciones sin marcador.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H5",
+  "severidad": "MINOR",
+  "ubicacion": "descriptivo.py",
+  "problema": "Docstring desactualizado.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H6",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract",
+  "problema": "'above 0.01' ambiguo.",
+  "correccion": "ver informe de la ronda 5"
+ },
+ {
+  "id": "H7",
+  "severidad": "MINOR",
+  "ubicacion": "PDF",
+  "problema": "Lista partida y blancos tras figuras.",
+  "correccion": "ver informe de la ronda 5"
+ }
+]

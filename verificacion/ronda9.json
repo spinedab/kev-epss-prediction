@@ -1,0 +1,16 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MINOR",
+  "ubicacion": "[6]",
+  "problema": "Nota de procedencia contradice §2.",
+  "correccion": "ver r9"
+ },
+ {
+  "id": "H2",
+  "severidad": "MINOR",
+  "ubicacion": "FUENTES",
+  "problema": "F6/F7 desactualizados.",
+  "correccion": "ver r9"
+ }
+]

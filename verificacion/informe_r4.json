@@ -1,0 +1,37 @@
+[
+ {
+  "id": "H1",
+  "severidad": "MINOR",
+  "ubicacion": "§2",
+  "problema": "'Cada versión desplaza las puntuaciones' sin fuente.",
+  "correccion": "ver informe de la ronda 4"
+ },
+ {
+  "id": "H2",
+  "severidad": "MINOR",
+  "ubicacion": "Abstract, Resumen, §6",
+  "problema": "Generaliza a EPSS lo que vale para seis de siete umbrales.",
+  "correccion": "ver informe de la ronda 4"
+ },
+ {
+  "id": "H3",
+  "severidad": "MINOR",
+  "ubicacion": "§3.3, §3.4, docstring",
+  "problema": "No lista los recuentos de la adenda 1b.",
+  "correccion": "ver informe de la ronda 4"
+ },
+ {
+  "id": "H4",
+  "severidad": "MINOR",
+  "ubicacion": "registro",
+  "problema": "Registrar la ronda 4.",
+  "correccion": "ver informe de la ronda 4"
+ },
+ {
+  "id": "H5",
+  "severidad": "MINOR",
+  "ubicacion": "Estado",
+  "problema": "Cifras salen de dos scripts en todo el documento, no solo §5.",
+  "correccion": "ver informe de la ronda 4"
+ }
+]

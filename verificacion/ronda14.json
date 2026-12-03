@@ -1,0 +1,9 @@
+[
+ {
+  "id": "M1",
+  "severidad": "MINOR",
+  "ubicacion": "03-kev-epss/LICENSE (cabecera); igual en 02-mcp-agentes/LICENSE y 04-pqc-criptoagilidad/LICENSE",
+  "problema": "La cabecera asigna MIT a figuras/generar_figuras.py y CC BY 4.0 a las 'figure images in figuras/', pero no dice nada de los ficheros de metadatos figuras/fig0N_*.json (hashes, texto alternativo), que no son ni código ni imagen. Es una ambigüedad residual del mismo tipo que R13-L2.",
+  "correccion": "Nombrar los .json en una de las dos líneas, p. ej. 'Text and figures (manuscrito/, figure images and their .json metadata in figuras/): CC BY 4.0', en los tres whitepapers."
+ }
+]

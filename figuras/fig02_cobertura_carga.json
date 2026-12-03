@@ -1,0 +1,13 @@
+{
+ "png": "fig02_cobertura_carga.png",
+ "png_sha256": "2b1688bc62b05f9a604541135bbbf4a978b8d2cc86a9d1c5e65e2e1ae74d83c7",
+ "script": "figuras/generar_figuras.py",
+ "script_sha256": "82091b39b61ebbdff85e3eda756e0e604af8a060066bb74fcca6d0f90832d34c",
+ "fuentes": {
+  "lab/resultados/resultados.json": "1dd1da66cbfc46d78b5efe93800fd9a4e4ef0309592447eca6fd5959bbf7232c"
+ },
+ "alt": "Panel a: barra apilada de las entradas en KEV de la ventana; la mayoría no tenía puntuación EPSS en D0, y de las puntuadas solo una parte superaba 0,088. Panel b: dispersión de cobertura frente a carga para cada umbral de probabilidad y de percentil, con la carga en escala logarítmica.",
+ "generada_utc": "2026-11-29T16:34:59+00:00",
+ "python": "3.12.0",
+ "matplotlib": "3.10.9"
+}

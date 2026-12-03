@@ -1,0 +1,113 @@
+# Cada cifra propia del manuscrito → fichero de resultados y ruta JSON (PLAYBOOK §5).
+# Las rutas en lista se usan cuando una clave contiene un punto.
+- {id: T1, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.01", "marcadas"], valor: 141559}
+- {id: T2, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.01", "verdaderos_positivos"], valor: 25}
+- {id: T3, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "mejora_sobre_azar"], valor: 1.3}
+- {id: T4, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.088", "marcadas"], valor: 17584}
+- {id: T5, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.088", "verdaderos_positivos"], valor: 14}
+- {id: T6, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "mejora_sobre_azar"], valor: 5.9}
+- {id: T7, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.1", "marcadas"], valor: 15902}
+- {id: T8, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.1", "verdaderos_positivos"], valor: 14}
+- {id: T9, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "mejora_sobre_azar"], valor: 6.6}
+- {id: T10, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.5", "marcadas"], valor: 3429}
+- {id: T11, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.5", "verdaderos_positivos"], valor: 5}
+- {id: T12, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "mejora_sobre_azar"], valor: 10.9}
+- {id: T13, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.9", "marcadas"], valor: 33105}
+- {id: T14, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.9", "verdaderos_positivos"], valor: 19}
+- {id: T15, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "mejora_sobre_azar"], valor: 4.3}
+- {id: T16, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.95", "marcadas"], valor: 16013}
+- {id: T17, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.95", "verdaderos_positivos"], valor: 14}
+- {id: T18, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "mejora_sobre_azar"], valor: 6.5}
+- {id: T19, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.99", "marcadas"], valor: 2668}
+- {id: T20, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/resultados.json, ruta: ["politicas", "percentil>=0.99", "verdaderos_positivos"], valor: 4}
+- {id: T21, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "mejora_sobre_azar"], valor: 11.2}
+- {id: T22, texto: "177 entradas en KEV", fuente: lab/resultados/resultados.json, ruta: kev_ventana, valor: 177}
+- {id: T23, texto: "131 de las 177 entradas en KEV (74,0 %)", fuente: lab/resultados/resultados.json, ruta: ventana_sin_puntuacion_d0, valor: 131}
+- {id: T24, texto: "131 de las 177 entradas en KEV (74,0 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.sin_puntuacion_pct, valor: 74.0}
+- {id: T25, texto: "130 de ellas llevan un identificador de 2026", fuente: lab/resultados/descriptivo.json, ruta: sin_puntuacion_con_id_2026, valor: 130}
+- {id: T26, texto: "2 de las 131 seguían sin puntuación", fuente: lab/resultados/descriptivo.json, ruta: ventana_sin_puntuacion_tampoco_hoy, valor: 2}
+- {id: T27, texto: "**Puntuadas en D0:** 46", fuente: lab/resultados/resultados.json, ruta: positivos_puntuados_en_d0, valor: 46}
+- {id: T28, texto: "343.221 CVE", fuente: lab/resultados/resultados.json, ruta: poblacion_puntuada_no_kev, valor: 343221}
+- {id: T29, texto: "0,0134 %", fuente: lab/resultados/resultados.json, ruta: tasa_base, valor: 0.000134}
+- {id: T30, texto: "0,6636", fuente: lab/resultados/resultados.json, ruta: positivos_percentil_d0.mediana, valor: 0.6636}
+- {id: T31, texto: "0,3811", fuente: lab/resultados/resultados.json, ruta: positivos_percentil_d0.p25, valor: 0.3811}
+- {id: T32, texto: "0,01292", fuente: lab/resultados/resultados.json, ruta: positivos_epss_d0_mediana, valor: 0.01292}
+- {id: T33, texto: "0,9339", fuente: lab/resultados/resultados.json, ruta: ventana_percentil_actual_mediana_descriptivo, valor: 0.9339}
+- {id: T34, texto: "las 175 entradas de la ventana", fuente: lab/resultados/descriptivo.json, ruta: ventana_con_puntuacion_actual, valor: 175}
+- {id: T35, texto: "(27 de 46)", fuente: lab/resultados/descriptivo.json, ruta: positivos_bajo_percentil_090_en_d0, valor: 27}
+- {id: T36, texto: "1.808 entradas", fuente: lab/resultados/resultados.json, ruta: kev_total, valor: 1808}
+- {id: T37, texto: "hay un caso así", fuente: lab/resultados/descriptivo.json, ruta: entradas_con_dateAdded_igual_a_D0, valor: 1}
+- {id: T38, texto: "131 of the 177 additions (74.0 %)", fuente: lab/resultados/resultados.json, ruta: ventana_sin_puntuacion_d0, valor: 131}
+- {id: T39, texto: "130 of them carry a 2026 identifier", fuente: lab/resultados/descriptivo.json, ruta: sin_puntuacion_con_id_2026, valor: 130}
+- {id: T40, texto: "flagged 14 (30.4 %; 95 % CI 19.1–44.8 %)", fuente: lab/resultados/resultados.json, ruta: ["politicas", "epss>=0.088", "verdaderos_positivos"], valor: 14}
+- {id: T41, texto: "about 5.9 times", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "mejora_sobre_azar"], valor: 5.9}
+- {id: T42, texto: "flagged 19 (41.3 %) at 9.6 % workload", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct090_carga_pct, valor: 9.6}
+- {id: T43, texto: "con una carga del 9,6 %", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct090_carga_pct, valor: 9.6}
+- {id: T44, texto: "marking 5.1 % of the 343,221", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.p088_carga_pct, valor: 5.1}
+- {id: T45, texto: "los 1.631 que ya estaban en KEV", fuente: lab/resultados/resultados.json, ruta: kev_en_d0, valor: 1631}
+- {id: T46, texto: "unas 5,9 veces", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "mejora_sobre_azar"], valor: 5.9}
+- {id: T47, texto: "son 14 de las 177 entradas de la ventana", fuente: lab/resultados/descriptivo.json, ruta: positivos_p088_sobre_ventana, valor: 14}
+- {id: T48, texto: "y 1 es de 2021", fuente: lab/resultados/descriptivo.json, ruta: sin_puntuacion_con_id_2021, valor: 1}
+- {id: T49, texto: "como mucho, en 1.682 CVE", fuente: lab/resultados/descriptivo.json, ruta: diferencia_marcados_p088_menos_p01, valor: 1682}
+- {id: T50, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 |", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.p088_cobertura_pct, valor: 30.4}
+- {id: T51, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 |", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct090_cobertura_pct, valor: 41.3}
+- {id: T52, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 |", fuente: lab/resultados/descriptivo.json, ruta: [por_politica, "epss>=0.088", ic95_cobertura_wilson_pct, 0], valor: 19.1}
+- {id: T53, texto: "95 % CI 19.1–44.8 %", fuente: lab/resultados/descriptivo.json, ruta: [por_politica, "epss>=0.088", ic95_cobertura_wilson_pct, 1], valor: 44.8}
+- {id: T54, texto: "flagged 19 (41.3 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct090_cobertura_pct, valor: 41.3}
+- {id: T55, texto: "IC 95 %: 19,1–44,8 %", fuente: lab/resultados/descriptivo.json, ruta: [por_politica, "epss>=0.088", ic95_cobertura_wilson_pct, 0], valor: 19.1}
+- {id: T59, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "ic95_cobertura_wilson_pct", 0], valor: 40.2}
+- {id: T60, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "ic95_cobertura_wilson_pct", 1], valor: 67.8}
+- {id: T64, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "ic95_cobertura_wilson_pct", 0], valor: 19.1}
+- {id: T65, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "ic95_cobertura_wilson_pct", 1], valor: 44.8}
+- {id: T69, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "ic95_cobertura_wilson_pct", 0], valor: 19.1}
+- {id: T70, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "ic95_cobertura_wilson_pct", 1], valor: 44.8}
+- {id: T74, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "ic95_cobertura_wilson_pct", 0], valor: 4.7}
+- {id: T75, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "ic95_cobertura_wilson_pct", 1], valor: 23.0}
+- {id: T79, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "ic95_cobertura_wilson_pct", 0], valor: 28.3}
+- {id: T80, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "ic95_cobertura_wilson_pct", 1], valor: 55.7}
+- {id: T84, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "ic95_cobertura_wilson_pct", 0], valor: 19.1}
+- {id: T85, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "ic95_cobertura_wilson_pct", 1], valor: 44.8}
+- {id: T89, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "ic95_cobertura_wilson_pct", 0], valor: 3.4}
+- {id: T90, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "ic95_cobertura_wilson_pct", 1], valor: 20.3}
+- {id: T91, texto: "obligaba a revisar el 5,1 % de los CVE", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.p088_carga_pct, valor: 5.1}
+- {id: T92, texto: "marcó 19 (41,3 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct090_cobertura_pct, valor: 41.3}
+- {id: T93, texto: "es el 12.º de los 46 valores ordenados", fuente: lab/resultados/resultados.json, ruta: positivos_puntuados_en_d0, valor: 46}
+- {id: T94, texto: "la carga del percentil 95 es del 4,7 %", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.pct095_carga_pct, valor: 4.7}
+- {id: T95, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "cobertura_pct"], valor: 54.3}
+- {id: T96, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "carga_pct"], valor: 41.2}
+- {id: T97, texto: "| EPSS ≥ 0,01 | 141.559 | 25 | 54,3 % | 40,2–67,8 | 0,02 % | 41,2 % | 1,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.01", "eficiencia_pct"], valor: 0.02}
+- {id: T98, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "cobertura_pct"], valor: 30.4}
+- {id: T99, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "carga_pct"], valor: 5.1}
+- {id: T100, texto: "| EPSS ≥ 0,088 | 17.584 | 14 | 30,4 % | 19,1–44,8 | 0,08 % | 5,1 % | 5,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.088", "eficiencia_pct"], valor: 0.08}
+- {id: T101, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "cobertura_pct"], valor: 30.4}
+- {id: T102, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "carga_pct"], valor: 4.6}
+- {id: T103, texto: "| EPSS ≥ 0,1 | 15.902 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,6 % | 6,6 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.1", "eficiencia_pct"], valor: 0.09}
+- {id: T104, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "cobertura_pct"], valor: 10.9}
+- {id: T105, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "carga_pct"], valor: 1.0}
+- {id: T106, texto: "| EPSS ≥ 0,5 | 3.429 | 5 | 10,9 % | 4,7–23,0 | 0,15 % | 1,0 % | 10,9 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "epss>=0.5", "eficiencia_pct"], valor: 0.15}
+- {id: T107, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "cobertura_pct"], valor: 41.3}
+- {id: T108, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "carga_pct"], valor: 9.6}
+- {id: T109, texto: "| Percentil ≥ 0,90 | 33.105 | 19 | 41,3 % | 28,3–55,7 | 0,06 % | 9,6 % | 4,3 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.9", "eficiencia_pct"], valor: 0.06}
+- {id: T110, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "cobertura_pct"], valor: 30.4}
+- {id: T111, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "carga_pct"], valor: 4.7}
+- {id: T112, texto: "| Percentil ≥ 0,95 | 16.013 | 14 | 30,4 % | 19,1–44,8 | 0,09 % | 4,7 % | 6,5 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.95", "eficiencia_pct"], valor: 0.09}
+- {id: T113, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "cobertura_pct"], valor: 8.7}
+- {id: T114, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "carga_pct"], valor: 0.8}
+- {id: T115, texto: "| Percentil ≥ 0,99 | 2.668 | 4 | 8,7 % | 3,4–20,3 | 0,15 % | 0,8 % | 11,2 |", fuente: lab/resultados/descriptivo.json, ruta: ["por_politica", "percentil>=0.99", "eficiencia_pct"], valor: 0.15}
+- {id: T116, texto: "Among the 46 scored additions", fuente: lab/resultados/resultados.json, ruta: positivos_puntuados_en_d0, valor: 46}
+- {id: T117, texto: "131 de las 177 entradas (74,0 %)", fuente: lab/resultados/resultados.json, ruta: ventana_sin_puntuacion_d0, valor: 131}
+- {id: T118, texto: "131 de las 177 entradas (74,0 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.sin_puntuacion_pct, valor: 74.0}
+- {id: T119, texto: "Entre las 46 que sí estaban puntuadas", fuente: lab/resultados/resultados.json, ruta: positivos_puntuados_en_d0, valor: 46}
+- {id: T120, texto: "EPSS marcó 14 (30,4 %;", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.p088_cobertura_pct, valor: 30.4}
+- {id: T121, texto: "incertidumbre amplia (46 positivos)", fuente: lab/resultados/resultados.json, ruta: positivos_puntuados_en_d0, valor: 46}
+- {id: T122, texto: "es el 12.º de los 46 valores ordenados", fuente: lab/resultados/descriptivo.json, ruta: indice_cuartil_inferior_1_based, valor: 12}
+- {id: T123, texto: "observed the 177 CVEs added to KEV", fuente: lab/resultados/resultados.json, ruta: kev_ventana, valor: 177}
+- {id: T124, texto: "131 of the 177 additions (74.0 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.sin_puntuacion_pct, valor: 74.0}
+- {id: T125, texto: "131 of the 177 additions (74.0 %)", fuente: lab/resultados/resultados.json, ruta: kev_ventana, valor: 177}
+- {id: T126, texto: "flagged 14 (30.4 %; 95 % CI 19.1–44.8 %)", fuente: lab/resultados/descriptivo.json, ruta: porcentajes_desde_recuentos.p088_cobertura_pct, valor: 30.4}
+- {id: T127, texto: "flagged 14 (30.4 %; 95 % CI 19.1–44.8 %)", fuente: lab/resultados/descriptivo.json, ruta: [por_politica, "epss>=0.088", ic95_cobertura_wilson_pct, 0], valor: 19.1}
+- {id: T128, texto: "of the 343,221 scored CVEs", fuente: lab/resultados/resultados.json, ruta: poblacion_puntuada_no_kev, valor: 343221}
+- {id: T129, texto: "A 90th-percentile cut flagged 19", fuente: lab/resultados/resultados.json, ruta: [politicas, "percentil>=0.9", verdaderos_positivos], valor: 19}
+- {id: T130, texto: "EPSS marcó 14 (30,4 %;", fuente: lab/resultados/resultados.json, ruta: [politicas, "epss>=0.088", verdaderos_positivos], valor: 14}
+- {id: T131, texto: "IC 95 %: 19,1–44,8 %", fuente: lab/resultados/descriptivo.json, ruta: [por_politica, "epss>=0.088", ic95_cobertura_wilson_pct, 1], valor: 44.8}
+- {id: T132, texto: "marcó 19 (41,3 %)", fuente: lab/resultados/resultados.json, ruta: [politicas, "percentil>=0.9", verdaderos_positivos], valor: 19}

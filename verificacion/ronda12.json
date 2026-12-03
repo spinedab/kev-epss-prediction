@@ -1,0 +1,9 @@
+[
+ {
+  "id": "C1",
+  "severidad": "MINOR",
+  "ubicacion": "ciberseguridad/03-kev-epss/LICENSE, línea 1",
+  "problema": "LICENSE declara «Code (lab/, scripts, KQL, Terraform): MIT License» sin excepción, de modo que lab/datos/ (catálogo KEV de CISA e instantáneas EPSS de FIRST, redistribuidos en el repositorio) queda nominalmente bajo MIT. README.md («Third-party data keeps its original terms») y la portada del PDF («los datos de CISA y FIRST conservan sus condiciones») sí hacen la excepción, así que LICENSE no coincide con ellos. CITATION.cff [MIT, CC-BY-4.0] es correcto para la obra propia.",
+  "correccion": "Añadir en LICENSE, como en 02-mcp-agentes, una excepción del tipo «EXCEPT lab/datos/, third-party data that keeps its original terms (CISA KEV; EPSS by FIRST.org, attribution: \"EPSS scores provided by FIRST.org\")»."
+ }
+]
